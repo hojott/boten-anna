@@ -13,7 +13,6 @@ Create a bot in @BotFather and copy the bot_token into `.env`.
 Add the bot as an admin to a channel. It doesn't need any admin rights.
 
 ## Using the API
-The API has two endpoints
 
 ### `GET /ping`
 
@@ -45,4 +44,4 @@ Currently needs:
 - Make code better
 
 ## Licence
-Unlicensed - basically do watever you whant
+Unlicensed
