@@ -24,14 +24,12 @@ Returns `{"status": "pong"}`
 Returns 20 latest messages stored in database.
 
 ```
-[
-    {
-        "created_at":1795928842,
-        "message_type":"info",
-        "text_en":"Hello world",
-        "text_fi":"Hei maailma"
-    }
-]
+[{
+    "created_at":1795928842,
+    "message_type":"info",
+    "text_en":"Hello world",
+    "text_fi":"Hei maailma"
+}]
 ```
 
 Message types are defined by ![MessageType](src/boten_anno/app_types.py).
