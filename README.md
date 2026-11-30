@@ -40,6 +40,7 @@ Currently needs:
 - Add docker image
 - Split message text at translation
 - Switch to Telethon for easier access to channels
+- Switch to FastAPI?
 - Improve event advertisement detection
 - Make code better
 
