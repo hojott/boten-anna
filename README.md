@@ -41,6 +41,7 @@ Currently needs:
 - Split message text at translation
 - Switch to Telethon for easier access to channels
 - Switch to FastAPI?
+- Limit max messages if unauthenticated?
 - Improve event advertisement detection
 - Make code better
 
